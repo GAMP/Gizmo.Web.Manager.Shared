@@ -161,13 +161,13 @@
         public const string ConfigurationTimeOfferEdit = "/configuration/timeoffers/timeoffers/edit";
         public const string ConfigurationTimeOffersPriorities = "/configuration/timeoffers/priorities";
         public const string ConfigurationClientShell = "/configuration/clientshell";
+        public const string ConfigurationMobileApp = "/configuration/mobileapp";
         public const string ConfigurationCommunicationMethodSMTPEdit = "/configuration/communicationmethods/smtp";
         public const string ConfigurationVerificationMethods = "/configuration/verificationmethods";
         public const string ConfigurationVerificationMethodAdd = "/configuration/verificationmethods/add";
         public const string ConfigurationVerificationMethodEdit = "/configuration/verificationmethods/edit";
         public const string ConfigurationNotifications = "/configuration/notifications";
         public const string ConfigurationActionCenter = "/configuration/actioncenter";
-        public const string ConfigurationMaps = "/configuration/maps";
         public const string ConfigurationFileSystem = "/configuration/filesystem";
         public const string ConfigurationPaymentMethods = "/configuration/paymentmethods";
         public const string ConfigurationPaymentMethodEdit = "/configuration/paymentmethods/edit";
