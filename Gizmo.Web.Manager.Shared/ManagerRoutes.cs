@@ -28,6 +28,7 @@
         public const string POSDeposits = "/pos/deposits";
         public const string POSDepositDetails = "/pos/deposit/details";
         public const string POSDepositVoid = "/pos/deposit/void";
+        public const string POSUnpaidInvoices = "/pos/unpaidinvoices";
         public const string POSWithdraw = "/pos/withdraw";
         public const string POSPayInOut = "/pos/payinout";
         public const string User = "/user";
