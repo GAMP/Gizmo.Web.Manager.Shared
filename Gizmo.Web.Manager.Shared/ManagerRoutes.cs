@@ -169,6 +169,7 @@
         public const string ConfigurationNotifications = "/configuration/notifications";
         public const string ConfigurationActionCenter = "/configuration/actioncenter";
         public const string ConfigurationAI = "/configuration/ai";
+        public const string ConfigurationChat = "/configuration/chat";
         public const string ConfigurationFileSystem = "/configuration/filesystem";
         public const string ConfigurationPaymentMethods = "/configuration/paymentmethods";
         public const string ConfigurationPaymentMethodEdit = "/configuration/paymentmethods/edit";
