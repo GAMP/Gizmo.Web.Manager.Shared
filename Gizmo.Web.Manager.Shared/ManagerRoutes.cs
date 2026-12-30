@@ -28,6 +28,7 @@
         public const string POSDeposits = "/pos/deposits";
         public const string POSDepositDetails = "/pos/deposit/details";
         public const string POSDepositVoid = "/pos/deposit/void";
+        public const string POSUnpaidInvoices = "/pos/unpaidinvoices";
         public const string POSWithdraw = "/pos/withdraw";
         public const string POSPayInOut = "/pos/payinout";
         public const string User = "/user";
@@ -169,6 +170,7 @@
         public const string ConfigurationNotifications = "/configuration/notifications";
         public const string ConfigurationActionCenter = "/configuration/actioncenter";
         public const string ConfigurationAI = "/configuration/ai";
+        public const string ConfigurationChat = "/configuration/chat";
         public const string ConfigurationFileSystem = "/configuration/filesystem";
         public const string ConfigurationPaymentMethods = "/configuration/paymentmethods";
         public const string ConfigurationPaymentMethodEdit = "/configuration/paymentmethods/edit";
@@ -179,6 +181,7 @@
         public const string ConfigurationInvoices = "/configuration/invoices";
         public const string ConfigurationScheduleReports = "/configuration/schedules/reports";
         public const string ConfigurationScheduleReportEdit = "/configuration/schedules/reports/edit";
+        public const string ConfigurationManager = "/configuration/manager";
         public const string ConfigurationAbout = "/configuration/about";
     }
 }
